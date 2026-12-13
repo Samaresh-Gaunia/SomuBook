@@ -1,0 +1,32 @@
+
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build files
+dist/
+build/
+coverage/
+
+# React Native
+.expo/
+.expo-shared/
+android/.gradle/
+ios/Pods/
